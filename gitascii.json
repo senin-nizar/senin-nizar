@@ -18,7 +18,7 @@
       "locked": false,
       "visible": true,
       "zIndex": 1,
-      "instanceId": "widget_1798216293236_0"
+      "instanceId": "widget_1798217290365_0"
     },
     {
       "widgetId": "wrapped-top-languages",
@@ -37,7 +37,7 @@
       "locked": false,
       "visible": true,
       "zIndex": 2,
-      "instanceId": "widget_1798216293236_1"
+      "instanceId": "widget_1798217290365_1"
     },
     {
       "widgetId": "wrapped-receipt",
@@ -56,7 +56,7 @@
       "locked": false,
       "visible": true,
       "zIndex": 3,
-      "instanceId": "widget_1798216293236_2"
+      "instanceId": "widget_1798217290365_2"
     },
     {
       "widgetId": "wrapped-total-commits",
@@ -75,7 +75,7 @@
       "locked": false,
       "visible": true,
       "zIndex": 4,
-      "instanceId": "widget_1798216293236_3"
+      "instanceId": "widget_1798217290365_3"
     },
     {
       "widgetId": "wrapped-persona",
@@ -89,12 +89,17 @@
         "height": 250
       },
       "config": {
-        "wrapLocale": "en"
+        "wrapLocale": "en",
+        "wrapPeak": "month",
+        "animationType": "none",
+        "animationPreviewKey": 2,
+        "wrapPalette": "citrus",
+        "secondaryColor": "#f0f0f0"
       },
       "locked": false,
       "visible": true,
       "zIndex": 5,
-      "instanceId": "widget_1798216293236_4"
+      "instanceId": "widget_1798217290365_4"
     },
     {
       "widgetId": "wrapped-top-repo",
@@ -113,7 +118,7 @@
       "locked": false,
       "visible": true,
       "zIndex": 6,
-      "instanceId": "widget_1798216293236_5"
+      "instanceId": "widget_1798217290365_5"
     },
     {
       "widgetId": "wrapped-eras",
@@ -127,12 +132,14 @@
         "height": 244
       },
       "config": {
-        "wrapLocale": "en"
+        "wrapLocale": "en",
+        "secondaryColor": "#ff4a4a",
+        "wrapPalette": "sunset"
       },
       "locked": false,
       "visible": true,
       "zIndex": 7,
-      "instanceId": "widget_1798216293236_6"
+      "instanceId": "widget_1798217290365_6"
     },
     {
       "widgetId": "wrapped-summary",
@@ -146,12 +153,14 @@
         "height": 250
       },
       "config": {
-        "wrapLocale": "en"
+        "wrapLocale": "en",
+        "wrapPalette": "citrus",
+        "secondaryColor": "#c5ff4a"
       },
       "locked": false,
       "visible": true,
       "zIndex": 8,
-      "instanceId": "widget_1798216293236_7"
+      "instanceId": "widget_1798217290365_7"
     }
   ],
   "globalStyles": {
@@ -168,7 +177,7 @@
   "templateId": "wrapped",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798216866968_iklw0",
-    "updatedAt": "2026-12-25T16:41:12.978Z"
+    "revision": "rev_1798217404790_z82nn",
+    "updatedAt": "2026-12-25T16:50:12.162Z"
   }
 }
